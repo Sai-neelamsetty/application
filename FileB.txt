@@ -1,1 +1,2 @@
 this is file B
+changed for this file
